@@ -43,7 +43,7 @@ inline uint8_t checkPos(cpos pos) {
     if (piece == -1) {
         return 0;
     }
-    return PIECES[piece].id;
+    return PIECES[piece]->pieceId;
 }
 
 #endif //FAIRY_CHESS_CHESSUTILS_H

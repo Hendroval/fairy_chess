@@ -15,11 +15,14 @@ using namespace std;
 
 
 class Pawn : BasePiece {
+    public:
+    using BasePiece::BasePiece;
     bool canDoubleMove = true;
-    void genValidMoves() {
+    void genValidMoves() override {
         validMoves = {};
 
     }
 };
+cpos a = {.x = 0, .y = 0};
 
 #endif //FAIRY_CHESS_PIECES_H
