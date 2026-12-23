@@ -15,8 +15,9 @@ vector BOARD(BOARD_SIZE, vector<signed short>(BOARD_SIZE));
 class BasePiece {
 public:
     vector<cpos> validMoves = {};
-    short x = 0;
-    short y = 0;
+    signed short x = 0;
+    signed short y = 0;
+    uint8_t id = 0;
     bool isBlack = false;
     void genValidMoves();
 };
