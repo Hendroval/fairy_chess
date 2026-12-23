@@ -22,6 +22,9 @@ class Pawn : BasePiece {
         validMoves = {};
 
     }
+    void movePiece(cpos dest) override {
+
+    }
 };
 cpos a = {.x = 0, .y = 0};
 

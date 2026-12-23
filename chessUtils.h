@@ -17,21 +17,17 @@ struct cpos {
     signed short y;
 };
 
-inline cpos moveX(cpos pos, const bool bw, signed short amt = 1) {
-    if (pos.x == 0 && not bw) {return pos;}
-    if (pos.x == BOARD_SIZE && bw) {return pos;}
-    pos.x += (bw ? -1 : 1) * amt;
+inline cpos moveX(cpos pos, const signed short amt = 1) {
+    pos.x += amt;
     return pos;
 }
 
-inline cpos moveY(cpos pos, const bool bw, signed short amt = 1) {
-    if (pos.y == 0 && not bw) {return pos;}
-    if (pos.y == BOARD_SIZE && bw) {return pos;}
+inline cpos moveY(cpos pos, const bool bw, const signed short amt = 1) {
     pos.y += (bw ? -1 : 1) * amt;
     return pos;
 }
 
-inline bool isValidPos(cpos pos) {
+inline bool isValidPos(const cpos pos) {
     if (pos.x >= 0 && pos.x < BOARD_SIZE && pos.y >= 0 && pos.y < BOARD_SIZE) {
         return true;
     }
